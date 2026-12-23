@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Unfill — Gizlilik Politikası / Privacy Policy</title>
+  <link rel="icon" type="image/svg+xml" href="unfill-favicon.svg" />
+  <style>
+    :root {
+      --bg: #111120;
+      --surface: #19192e;
+      --border: rgba(255, 255, 255, 0.12);
+      --text: #f4f4f8;
+      --text-dim: #a0a0be;
+      --accent: #f59e0b;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 24px 16px 48px;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.65;
+    }
+    .wrap {
+      max-width: 760px;
+      margin: 0 auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 24px;
+    }
+    .lang-bar {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 18px;
+      flex-wrap: wrap;
+    }
+    .lang-btn {
+      padding: 7px 14px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: transparent;
+      color: var(--text);
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .lang-btn.active {
+      background: var(--accent);
+      color: #161104;
+      border-color: transparent;
+    }
+    h1 { margin: 0 0 6px; font-size: 24px; }
+    h2 { margin-top: 22px; font-size: 17px; color: var(--accent); }
+    .meta { color: var(--text-dim); font-size: 13px; margin-bottom: 18px; }
+    a { color: var(--accent); }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 6px; }
+    .hidden { display: none; }
+    .back { display: inline-block; margin-top: 24px; font-size: 14px; font-weight: 600; text-decoration: none; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="lang-bar">
+      <button class="lang-btn active" id="btn-tr" onclick="setLang('tr')">Türkçe</button>
+      <button class="lang-btn" id="btn-en" onclick="setLang('en')">English</button>
+    </div>
+
+    <section id="sec-tr">
+      <h1>Unfill Gizlilik Politikası</h1>
+      <div class="meta">Son güncelleme: 22 Aralık 2026 · Yayıncı: SolaceHive Studio · İletişim: <a href="mailto:solacehive.studio@gmail.com">solacehive.studio@gmail.com</a></div>
+
+      <h2>1. Kapsam</h2>
+      <p>Bu Gizlilik Politikası, <strong>Unfill</strong> mobil/web bulmaca oyununun yerel cihaz verilerini, anonim oyun içi analitik kayıtlarını, reklam altyapısını ve uygulama içi satın alma (IAP) süreçlerini nasıl ele aldığını açıklar.</p>
+
+      <h2>2. İşlenen Bilgiler</h2>
+      <ul>
+        <li><strong>Yerel Kayıt Verileri (Cihazda Tutulur):</strong> Bölüm ilerlemesi, yıldızlar, altın bakiyesi, günlük seri/arşiv durumu, kozmetik seçimler, ses/titreşim tercihleri ve eski <code>ters_blok_v266_state</code> kaydından <code>unfill_state_v1</code> anahtarına yapılan geçiş verileri cihazınızdaki yerel depolamada (<code>localStorage</code>) saklanır.</li>
+        <li><strong>Anonim Oyun İçi Analitik (Google Sheets / Apps Script):</strong> Oynanış dengesini ve bölüm zorluğunu ölçmek için rastgele üretilmiş oyuncu kimliği (<code>pid</code>), oturum kimliği (<code>sid</code>), kurulumdan bu yana geçen gün (<code>d</code>), dil (<code>lang</code>), mod (<code>mode</code>), bölüm (<code>lvl</code>), altın miktarı, olay adı (<code>session_start</code>, <code>level_start</code>, <code>level_complete</code>, <code>deadend</code>, <code>use_hint</code> vb.) ile bölüm süresi/yıldız/ödül gibi teknik alanlar gönderilebilir. Ad, soyad, e-posta veya doğrudan kimlik belirleyici toplanmaz.</li>
+        <li><strong>Reklam Verileri (Google AdMob — Mobil Sürüm):</strong> Mobil uygulamada geçiş ve ödüllü reklamlar gösterilirken Google AdMob SDK'sı reklam sunumu, sahtekârlık önleme ve ölçümleme için cihaz/reklam tanımlayıcıları veya IP tabanlı yaklaşık konum gibi verileri kendi politikaları kapsamında işleyebilir.</li>
+        <li><strong>Uygulama İçi Satın Alımlar (Mobil Sürüm):</strong> Reklamsız paket, başlangıç paketi veya altın paketleri Google Play Billing / Apple App Store üzerinden işlenir; kart bilgileriniz geliştiriciye ulaşmaz. Satın alma doğrulama/geri yükleme için işlem kimlikleri (<code>processedTxIds</code>) yerel olarak tutulur.</li>
+      </ul>
+
+      <h2>3. Kullanım Amaçları</h2>
+      <ul>
+        <li>Oyunun çalışması, ilerlemenin korunması ve satın alınan içeriklerin tanımlanması,</li>
+        <li>Bölüm hunisi, çıkmaz sokak ve süre analizleriyle oynanış kalitesinin iyileştirilmesi,</li>
+        <li>Reklam gösterimi ve kötüye kullanım/sahtekârlık önleme.</li>
+      </ul>
+
+      <h2>4. Üçüncü Taraflar ve Saklama</h2>
+      <p>Veriler üçüncü taraflara <strong>satılmaz</strong>. Analitik kayıtları SolaceHive Studio'nun Google Sheets / Apps Script hattında; reklam ve ödeme işlemleri ise Google/Apple altyapılarında tutulur. Geri bildirim gönderirseniz e-postanızdaki içerik yalnızca destek yanıtı için kullanılır.</p>
+
+      <h2>5. Haklarınız ve İletişim</h2>
+      <p>Yerel verilerinizi uygulama/tarayıcı verilerini temizleyerek silebilirsiniz. Gizlilik talepleri ve silme istekleri için <a href="mailto:solacehive.studio@gmail.com">solacehive.studio@gmail.com</a> adresine yazabilirsiniz.</p>
+      <a class="back" href="index.html">← Oyuna Dön</a>
+    </section>
+
+    <section id="sec-en" class="hidden">
+      <h1>Unfill Privacy Policy</h1>
+      <div class="meta">Last updated: December 22, 2026 · Publisher: SolaceHive Studio · Contact: <a href="mailto:solacehive.studio@gmail.com">solacehive.studio@gmail.com</a></div>
+
+      <h2>1. Scope</h2>
+      <p>This Privacy Policy explains how <strong>Unfill</strong> handles on-device save data, anonymous in-game telemetry, advertising services, and in-app purchases (IAP).</p>
+
+      <h2>2. Information We Handle</h2>
+      <ul>
+        <li><strong>On-Device Save Data:</strong> Level progress, stars, gold balance, daily streak/archive state, cosmetics, audio/haptic settings, and migration from legacy <code>ters_blok_v266_state</code> to <code>unfill_state_v1</code> are stored locally on your device (<code>localStorage</code>).</li>
+        <li><strong>Anonymous Telemetry (Google Sheets / Apps Script):</strong> To balance levels and track stability, the game may send a generated player ID (<code>pid</code>), session ID (<code>sid</code>), days since install (<code>d</code>), language (<code>lang</code>), mode (<code>mode</code>), level (<code>lvl</code>), gold count, event names (such as <code>session_start</code>, <code>level_start</code>, <code>level_complete</code>, <code>deadend</code>, <code>use_hint</code>), and gameplay metrics (stars, duration, rewards). We do not collect names, email addresses, or direct account credentials.</li>
+        <li><strong>Advertising (Google AdMob — Mobile Build):</strong> In native builds, Google AdMob may process device/ad identifiers, diagnostics, and coarse IP-derived location to serve, cap, and measure ads under Google's policies.</li>
+        <li><strong>In-App Purchases (Mobile Build):</strong> Purchases (such as ad removal, starter bundle, or gold packs) are processed by Google Play / Apple App Store; payment card details are never received by the developer. Transaction IDs (<code>processedTxIds</code>) are kept locally to prevent duplicate grants and support restoration.</li>
+      </ul>
+
+      <h2>3. Purposes of Processing</h2>
+      <ul>
+        <li>Core gameplay, save persistence, and entitlement delivery,</li>
+        <li>Funnel, dead-end, and completion-time diagnostics,</li>
+        <li>Ad delivery, frequency capping, and fraud prevention.</li>
+      </ul>
+
+      <h2>4. Third Parties &amp; Retention</h2>
+      <p>We do not sell personal data. Telemetry is received by SolaceHive Studio's Google Sheets / Apps Script endpoint; billing and ad processing follow Google and Apple terms. Support emails sent to us are used solely to respond.</p>
+
+      <h2>5. Your Rights &amp; Contact</h2>
+      <p>You can clear local storage at any time via your device or browser. For privacy inquiries or deletion requests, contact <a href="mailto:solacehive.studio@gmail.com">solacehive.studio@gmail.com</a>.</p>
+      <a class="back" href="index.html">← Back to Game</a>
+    </section>
+  </div>
+
+  <script>
+    function setLang(l) {
+      document.getElementById('sec-tr').classList.toggle('hidden', l !== 'tr');
+      document.getElementById('sec-en').classList.toggle('hidden', l !== 'en');
+      document.getElementById('btn-tr').classList.toggle('active', l === 'tr');
+      document.getElementById('btn-en').classList.toggle('active', l === 'en');
+      document.documentElement.lang = l;
+    }
+    if (window.location.hash === '#en' || (navigator.language && !navigator.language.toLowerCase().startsWith('tr'))) {
+      setLang('en');
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="amberOuter" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E48409"/>
+      <stop offset="100%" stop-color="#CD6D06"/>
+    </linearGradient>
+    <linearGradient id="amberInner" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FCA81A"/>
+      <stop offset="55%" stop-color="#F69D0D"/>
+      <stop offset="100%" stop-color="#EC9108"/>
+    </linearGradient>
+    <linearGradient id="lightOuter" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F5B84B"/>
+      <stop offset="100%" stop-color="#E89E2E"/>
+    </linearGradient>
+    <linearGradient id="lightInner" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFDA78"/>
+      <stop offset="55%" stop-color="#FECE60"/>
+      <stop offset="100%" stop-color="#F9C14A"/>
+    </linearGradient>
+    <linearGradient id="goldRim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFD166"/>
+      <stop offset="50%" stop-color="#FABF27"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+    <clipPath id="lSlotClip">
+      <path d="M 420 386 H 604 A 34 34 0 0 1 638 420 V 622 A 54 54 0 0 0 692 676 H 894 A 34 34 0 0 1 928 710 V 894 A 34 34 0 0 1 894 928 H 420 A 34 34 0 0 1 386 894 V 420 A 34 34 0 0 1 420 386 Z"/>
+    </clipPath>
+  </defs>
+  <rect width="1024" height="1024" rx="200" fill="#12111F"/>
+  <g>
+    <rect x="85" y="85" width="274" height="274" rx="44" fill="url(#amberOuter)"/>
+    <rect x="107" y="107" width="230" height="230" rx="26" fill="url(#amberInner)"/>
+    <path d="M 117 201 V 139 A 22 22 0 0 1 139 117 H 267" fill="none" stroke="#FFD584" stroke-opacity="0.52" stroke-width="9" stroke-linecap="round"/>
+    <rect x="375" y="85" width="274" height="274" rx="44" fill="url(#lightOuter)"/>
+    <rect x="397" y="107" width="230" height="230" rx="26" fill="url(#lightInner)"/>
+    <path d="M 407 201 V 139 A 22 22 0 0 1 429 117 H 557" fill="none" stroke="#FFF4CE" stroke-opacity="0.72" stroke-width="9" stroke-linecap="round"/>
+    <rect x="665" y="85" width="274" height="274" rx="44" fill="url(#amberOuter)"/>
+    <rect x="687" y="107" width="230" height="230" rx="26" fill="url(#amberInner)"/>
+    <path d="M 697 201 V 139 A 22 22 0 0 1 719 117 H 847" fill="none" stroke="#FFD584" stroke-opacity="0.52" stroke-width="9" stroke-linecap="round"/>
+    <rect x="85" y="375" width="274" height="274" rx="44" fill="url(#lightOuter)"/>
+    <rect x="107" y="397" width="230" height="230" rx="26" fill="url(#lightInner)"/>
+    <path d="M 117 491 V 429 A 22 22 0 0 1 139 407 H 267" fill="none" stroke="#FFF4CE" stroke-opacity="0.72" stroke-width="9" stroke-linecap="round"/>
+    <rect x="665" y="375" width="274" height="274" rx="44" fill="url(#amberOuter)"/>
+    <rect x="687" y="397" width="230" height="230" rx="26" fill="url(#amberInner)"/>
+    <path d="M 697 491 V 429 A 22 22 0 0 1 719 407 H 847" fill="none" stroke="#FFD584" stroke-opacity="0.52" stroke-width="9" stroke-linecap="round"/>
+    <rect x="85" y="665" width="274" height="274" rx="44" fill="url(#amberOuter)"/>
+    <rect x="107" y="687" width="230" height="230" rx="26" fill="url(#amberInner)"/>
+    <path d="M 117 781 V 719 A 22 22 0 0 1 139 697 H 267" fill="none" stroke="#FFD584" stroke-opacity="0.52" stroke-width="9" stroke-linecap="round"/>
+    <g clip-path="url(#lSlotClip)">
+      <rect x="360" y="360" width="600" height="600" fill="#12111F"/>
+      <path d="M 420 386 H 604 A 34 34 0 0 1 638 420 V 622 A 54 54 0 0 0 692 676 H 894 A 34 34 0 0 1 928 710 V 894 A 34 34 0 0 1 894 928 H 420 A 34 34 0 0 1 386 894 V 420 A 34 34 0 0 1 420 386 Z" transform="translate(26, 26)" fill="#1D1E32"/>
+    </g>
+    <path d="M 420 386 H 604 A 34 34 0 0 1 638 420 V 622 A 54 54 0 0 0 692 676 H 894 A 34 34 0 0 1 928 710 V 894 A 34 34 0 0 1 894 928 H 420 A 34 34 0 0 1 386 894 V 420 A 34 34 0 0 1 420 386 Z" fill="none" stroke="url(#goldRim)" stroke-width="22" stroke-linejoin="round"/>
+  </g>
+</svg>
